@@ -117,46 +117,6 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     });
 
-    // 语言切换功能
-    const langBtn = document.getElementById('langBtn');
-    const langDropdown = document.getElementById('langDropdown');
-    const langText = langBtn?.querySelector('.lang-text');
-    
-    if (langBtn && langDropdown) {
-        // 点击语言按钮切换下拉菜单
-        langBtn.addEventListener('click', function(e) {
-            e.stopPropagation();
-            langDropdown.classList.toggle('active');
-        });
-
-        // 点击语言选项
-        const langOptions = langDropdown.querySelectorAll('.lang-option');
-        langOptions.forEach(option => {
-            option.addEventListener('click', function(e) {
-                e.preventDefault();
-                const lang = this.getAttribute('data-lang');
-                if (typeof setLanguage === 'function') {
-                    setLanguage(lang);
-                    // 更新按钮显示
-                    if (langText) {
-                        langText.textContent = lang === 'en' ? 'EN' : '中文';
-                    }
-                }
-                langDropdown.classList.remove('active');
-            });
-        });
-
-        // 点击外部关闭下拉菜单
-        document.addEventListener('click', function(e) {
-            if (!langBtn.contains(e.target) && !langDropdown.contains(e.target)) {
-                langDropdown.classList.remove('active');
-            }
-        });
-
-        // 初始化语言按钮显示
-        if (langText && typeof currentLang !== 'undefined') {
-            langText.textContent = currentLang === 'en' ? 'EN' : '中文';
-        }
-    }
+    // 语言切换功能已移至 lang.js 中统一管理
 });
 
