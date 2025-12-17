@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wenzhou Henghui Real Estate Marketing Planning Co., Ltd. - Professional real estate brokerage and marketing planning services">
+    <meta name="keywords" content="real estate brokerage,marketing planning,Wenzhou,property,Henghui">
+    <title>Wenzhou Henghui Real Estate Marketing Planning Co., Ltd. - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+    <header>
+        <nav class="navbar dark-navbar">
+            <div class="container">
+                <div class="logo">
+                    <div class="logo-circle">
+                        <span>恒汇</span>
+                    </div>
+                    <div class="logo-text">
+                        <h1>恒汇房产</h1>
+                    </div>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active" data-i18n="nav.home">Home</a></li>
+                    <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+                    <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+                    <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+                <div class="nav-right">
+                    <div class="language-switcher">
+                        <button class="lang-btn" id="langBtn">
+                            <span class="lang-icon">🌐</span>
+                            <span class="lang-text">EN</span>
+                        </button>
+                        <div class="lang-dropdown" id="langDropdown">
+                            <a href="#" class="lang-option" data-lang="en">English</a>
+                            <a href="#" class="lang-option" data-lang="zh">中文</a>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="nav-contact" data-i18n="nav.onlineConsultation">Online Consultation</a>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 英雄区域 - 借鉴比亚迪风格 -->
+        <section class="hero-byd-style">
+            <div class="hero-background" style="background-image: url('https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=1920&q=80');">
+                <!-- 使用Unsplash真实图片：现代城市天际线 -->
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content-byd">
+                <div class="hero-slogan">
+                    <h1 class="hero-title-main" data-i18n="home.heroTitle">Professional Integrity Future</h1>
+                    <p class="hero-subtitle">PROFESSIONAL · INTEGRITY · FUTURE</p>
+                    <div class="hero-brand">
+                        <span class="brand-name" data-i18n="home.brandName">Henghui Real Estate</span>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <a href="services.html" class="btn-hero-primary" data-i18n="home.learnServices">Learn More</a>
+                    <a href="contact.html" class="btn-hero-secondary" data-i18n="home.contactNow">Contact Now</a>
+                </div>
+            </div>
+            <div class="hero-indicators">
+                <button class="indicator-btn prev">←</button>
+                <div class="indicator-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="indicator-btn next">→</button>
+            </div>
+        </section>
+
+        <!-- 核心服务区域 -->
+        <section class="services-showcase dark-section">
+            <div class="container">
+                <h2 class="section-title-dark" data-i18n="home.coreServices">Core Services</h2>
+                <div class="services-grid-dark">
+                    <div class="service-card-dark">
+                        <div class="service-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=400&fit=crop&q=80" alt="Real Estate Brokerage Service" class="service-image" loading="lazy" onerror="this.onerror=null; this.src='https://picsum.photos/800/400?random=1';">
+                        </div>
+                        <div class="service-icon-dark">🏢</div>
+                        <h3 data-i18n="home.realEstateBrokerage">Real Estate Brokerage</h3>
+                        <p data-i18n="home.realEstateDesc">Professional real estate buying, selling, and leasing brokerage services, helping clients find ideal properties or suitable buyers/tenants.</p>
+                        <ul class="service-list" data-i18n-list="home.realEstateItems">
+                            <li>Property Sales & Purchase Agency</li>
+                            <li>Property Rental Services</li>
+                            <li>Property Valuation Consultation</li>
+                            <li>Transaction Processing</li>
+                        </ul>
+                        <a href="services.html" class="service-link" data-i18n="home.learnMore">Learn More →</a>
+                    </div>
+                    <div class="service-card-dark">
+                        <div class="service-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=400&fit=crop&q=80" alt="Marketing Planning Service" class="service-image" loading="lazy" onerror="this.onerror=null; this.src='https://picsum.photos/800/400?random=2';">
+                        </div>
+                        <div class="service-icon-dark">📊</div>
+                        <h3 data-i18n="home.marketingPlanning">Marketing Planning</h3>
+                        <p data-i18n="home.marketingDesc">Providing comprehensive marketing planning services for enterprises, formulating effective promotion strategies, and enhancing brand influence and market competitiveness.</p>
+                        <ul class="service-list" data-i18n-list="home.marketingItems">
+                            <li>Market Research & Analysis</li>
+                            <li>Brand Planning & Promotion</li>
+                            <li>Marketing Campaign Planning</li>
+                            <li>Digital Marketing Services</li>
+                        </ul>
+                        <a href="services.html" class="service-link" data-i18n="home.learnMore">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 优势展示 -->
+        <section class="advantages dark-section">
+            <div class="container">
+                <h2 class="section-title-dark" data-i18n="home.ourAdvantages">Our Advantages</h2>
+                <div class="advantages-grid">
+                    <div class="advantage-item">
+                        <div class="advantage-number">01</div>
+                        <h3 data-i18n="home.professionalTeam">Professional Team</h3>
+                        <p data-i18n="home.professionalTeamDesc">We have an experienced professional team that provides comprehensive real estate brokerage services for you.</p>
+                    </div>
+                    <div class="advantage-item">
+                        <div class="advantage-number">02</div>
+                        <h3 data-i18n="home.marketPlanning">Market Planning</h3>
+                        <p data-i18n="home.marketPlanningDesc">Professional marketing planning capabilities to help you develop effective market promotion strategies.</p>
+                    </div>
+                    <div class="advantage-item">
+                        <div class="advantage-number">03</div>
+                        <h3 data-i18n="home.integrityService">Integrity Service</h3>
+                        <p data-i18n="home.integrityServiceDesc">Based on integrity, providing transparent and reliable service experience for customers.</p>
+                    </div>
+                    <div class="advantage-item">
+                        <div class="advantage-number">04</div>
+                        <h3 data-i18n="home.efficientExecution">Efficient Execution</h3>
+                        <p data-i18n="home.efficientExecutionDesc">Quick response to customer needs, efficient completion of various businesses, saving your time costs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 公司简介 -->
+        <section class="company-intro dark-section">
+            <div class="container">
+                <div class="intro-content">
+                    <div class="intro-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&h=600&fit=crop&q=80" alt="公司简介 - 现代办公环境" class="intro-image" loading="lazy" onerror="this.onerror=null; this.src='https://picsum.photos/1200/600?random=3';">
+                    </div>
+                    <div class="intro-text">
+                        <h2 data-i18n="home.aboutHenghui">About Henghui</h2>
+                        <p class="intro-lead" data-i18n="home.aboutDesc">Wenzhou Henghui Real Estate Marketing Planning Co., Ltd. was established in 2020 and is a company specializing in real estate brokerage and marketing planning services.</p>
+                        <p data-i18n="home.aboutDesc2">We are committed to providing customers with high-quality real estate brokerage services and professional marketing planning solutions, with a professional, honest, and efficient service philosophy, helping customers succeed in real estate transactions and market promotion.</p>
+                        <div class="intro-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">4+</div>
+                                <div class="stat-label" data-i18n="home.yearsExperience">Years of Professional Experience</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">500+</div>
+                                <div class="stat-label" data-i18n="home.successCases">Success Cases</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">100%</div>
+                                <div class="stat-label" data-i18n="home.clientSatisfaction">Client Satisfaction</div>
+                            </div>
+                        </div>
+                        <a href="about.html" class="btn-intro" data-i18n="home.learnMore">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 - 借鉴比亚迪风格 -->
+    <footer class="footer-byd-style">
+        <div class="container">
+            <div class="footer-content-dark">
+                <div class="footer-section-dark">
+                    <h4 data-i18n="footer.aboutHenghui">About Henghui</h4>
+                    <ul>
+                        <li><a href="about.html" data-i18n="footer.companyProfile">Company Profile</a></li>
+                        <li><a href="about.html" data-i18n="footer.brandPhilosophy">Brand Philosophy</a></li>
+                        <li><a href="services.html" data-i18n="footer.services">Services</a></li>
+                        <li><a href="contact.html" data-i18n="footer.contact">Contact</a></li>
+                        <li><a href="privacy.html" data-i18n="footer.privacy">Privacy & Data Protection</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section-dark">
+                    <h4 data-i18n="footer.serviceProjects">Service Projects</h4>
+                    <ul>
+                        <li><a href="services.html" data-i18n="footer.realEstateBrokerage">Real Estate Brokerage</a></li>
+                        <li><a href="services.html" data-i18n="footer.marketingPlanning">Marketing Planning</a></li>
+                        <li><a href="services.html" data-i18n="footer.propertyValuation">Property Valuation Consultation</a></li>
+                        <li><a href="services.html" data-i18n="footer.transactionProcessing">Transaction Processing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section-dark">
+                    <h4 data-i18n="footer.news">News</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="footer.industryNews">Industry News</a></li>
+                        <li><a href="#" data-i18n="footer.companyNews">Company News</a></li>
+                        <li><a href="#" data-i18n="footer.marketAnalysis">Market Analysis</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section-dark">
+                    <h4 data-i18n="footer.legalInfo">Legal Information</h4>
+                    <ul>
+                        <li><a href="privacy.html" data-i18n="footer.privacyPolicy">Privacy Policy</a></li>
+                        <li><a href="terms.html" data-i18n="footer.termsOfService">Terms of Service</a></li>
+                        <li><a href="terms.html" data-i18n="footer.legalStatement">Legal Statement</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section-dark">
+                    <h4 data-i18n="footer.contactInfo">Contact Information</h4>
+                    <ul>
+                        <li data-i18n="footer.address">Address: Taishun County, Wenzhou City, Zhejiang Province</li>
+                        <li data-i18n="footer.addressDetail">Room 303, No. 480 Chengbei Road, Luoyang Town</li>
+                        <li><a href="contact.html" data-i18n="footer.onlineConsultation">Online Consultation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom-dark">
+                <p data-i18n="footer.copyright">Copyright © Wenzhou Henghui Real Estate Marketing Planning Co., Ltd. All Rights Reserved</p>
+                <div class="footer-links">
+                    <a href="terms.html" data-i18n="footer.legalStatement">Legal Statement</a>
+                    <span>|</span>
+                    <a href="privacy.html" data-i18n="footer.privacyProtection">Privacy Protection</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="lang.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
