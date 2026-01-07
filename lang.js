@@ -212,7 +212,10 @@ const translations = {
             address: "Address: Taishun County, Wenzhou City, Zhejiang Province",
             addressDetail: "Room 303, No. 480 Chengbei Road, Luoyang Town",
             onlineConsultation: "Online Consultation",
-            copyright: "Copyright © Wenzhou Henghui Real Estate Marketing Planning Co., Ltd. All Rights Reserved",
+            copyright: "© 2025 Wenzhou Henghui Real Estate Marketing Planning Co., Ltd.",
+            companyTagline: "Your Real Estate Service Expert",
+            privacyPolicyLink: "Privacy Policy",
+            termsOfServiceLink: "Terms of Service",
             legalStatement: "Legal Statement",
             privacyProtection: "Privacy Protection"
         },
@@ -536,7 +539,10 @@ const translations = {
             address: "地址：浙江省温州市泰顺县",
             addressDetail: "罗阳镇城北路480号303室",
             onlineConsultation: "在线咨询",
-            copyright: "Copyright © 温州恒汇房产营销策划有限公司 版权所有",
+            copyright: "© 2025 温州恒汇房产营销策划有限公司",
+            companyTagline: "您的房产服务专家",
+            privacyPolicyLink: "隐私政策",
+            termsOfServiceLink: "服务条款",
             legalStatement: "法律声明",
             privacyProtection: "隐私保护"
         },
